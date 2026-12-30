@@ -1,0 +1,4 @@
+# Photos only: nothing in this folder may run as a program.
+<FilesMatch "\.(php\d?|phtml|phar|cgi|pl|py)$">
+  Require all denied
+</FilesMatch>
