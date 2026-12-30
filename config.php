@@ -8,4 +8,4 @@
 const SITE_URL = '';
 
 const ADMIN_USER = 'admin';
-const ADMIN_PASSWORD = '';
+const ADMIN_PASSWORD = 'V9@mQ#7xLp!4Zk2';
